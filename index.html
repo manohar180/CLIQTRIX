@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dummy SalesIQ Bot Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      background: #4f46e5;
+      color: white;
+      width: 100%;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+    }
+    .container {
+      margin-top: 40px;
+      padding: 20px;
+      background: white;
+      width: 80%;
+      max-width: 700px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    p {
+      line-height: 1.6;
+    }
+    .bot-placeholder {
+      margin-top: 30px;
+      padding: 20px;
+      background: #e0e7ff;
+      border-radius: 10px;
+      border: 2px dashed #6366f1;
+      text-align: center;
+      color: #4f46e5;
+    }
+  </style>
+</head>
+<body>
+  <header>Dummy Website for SalesIQ Bot</header>
+
+  <div class="container">
+    <h2>Welcome to Our Demo Website</h2>
+    <p>
+      This is a simple dummy website created for integrating the Zoho SalesIQ bot.
+      You will place your SalesIQ script inside the page to test your bot.
+    </p>
+
+    <p>
+      Once your bot is created in Zoho SalesIQ, you will copy the **SalesIQ embed code**
+      and paste it at the bottom of this HTML file.
+    </p>
+
+    <div class="bot-placeholder">
+      <strong>SalesIQ Chat Widget Will Appear Here Once You Add the Script</strong>
+    </div>
+  </div>
+
+  <!-- Paste your SalesIQ bot embed script below -->
+
+<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script>
+<script id="zsiqscript" src="https://salesiq.zohopublic.com/widget?wc=siq1f5c71c2a5d070fcc95cc5126f426ce31e7a4087471b37fbca1a00e7f87a5645" defer></script>
+
+</body>
+</html>
